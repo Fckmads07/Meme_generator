@@ -20,7 +20,7 @@ input {
 button {
   padding: 12px;
   font-size: 1rem;
-  background-color: #5cb85c;
+  background-color: #2e7d32; /* darker green: white text needs 4.5:1 contrast */
   color: white;
   border: none;
   border-radius: 4px;
@@ -28,7 +28,7 @@ button {
 }
 
 button:hover {
-  background-color: #4cae4c;
+  background-color: #267326;
 }
 
 .meme {
@@ -62,3 +62,43 @@ button:hover {
 
 .meme .top    { top: 10px; }
 .meme .bottom { bottom: 10px; }
+
+/* Labels are for screen readers; the placeholders stay the visible hint */
+.container label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+input:focus-visible,
+button:focus-visible {
+  outline: 3px solid #1a1a2e;
+  outline-offset: 2px;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.status:empty {
+  display: none;
+}
+
+.status.error {
+  color: #b00020;
+}
+
+@media (max-width: 640px) {
+  .container {
+    margin: 16px;
+  }
+
+  .meme .top,
+  .meme .bottom {
+    font-size: 1.3rem;
+  }
+}
