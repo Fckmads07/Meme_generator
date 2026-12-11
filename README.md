@@ -1,14 +1,28 @@
 
 # 🎭 Générateur de Mèmes
 
-
-
 ---
 
 ## Description
 
 Application React qui génère des mèmes avec des images de l'API Imgflip.
 L'utilisateur peut ajouter du texte en haut et en bas de l'image.
+
+Projet scolaire (TP3).
+
+---
+
+## Lancer le projet
+
+```bash
+npm install
+npm run dev      # serveur de développement
+npm run build    # version de production dans dist/
+npm run lint     # vérification ESLint
+```
+
+Les images viennent de `https://api.imgflip.com/get_memes` : il faut une connexion Internet.
+Si l'API ne répond pas, un message d'erreur s'affiche au lieu d'une page vide.
 
 ---
 
@@ -24,7 +38,3 @@ L'utilisateur peut ajouter du texte en haut et en bas de l'image.
 - [x] Modification du Header
 - [x] Changement de l'icône et du nom du site
 - [x] Amelioration du README
-=======
-# Meme_generator
-This is my school TP3 projet 
-
