@@ -1,13 +1,28 @@
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+:root {
+  --sun: #ffd21f;
+  --ink: #1b1036;
+  --pink: #e0195f;
+  --sky: #2b4bff;
+  --paper: #fff;
+  font: 17px/1.5 "Trebuchet MS", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--sun);
 }
+* { box-sizing: border-box; margin: 0; }
+body { overflow-x: hidden; }
+h1, h2 { font-family: Impact, "Haettenschweiler", "Arial Narrow Bold", sans-serif; font-weight: 400; line-height: 1.05; }
+h1 { font-size: clamp(2.6rem, 8vw, 5rem); transform: perspective(30rem) rotateX(18deg); text-shadow: 0 .04em 0 #e8a800, 0 .08em 0 #c98d00, 0 .14em .12em #7a530066; }
+h2 { font-size: 1.6rem; }
+header { padding: 1.5rem 1rem 0; text-align: center; }
+main { max-width: 72rem; margin: 0 auto; padding: 0 1rem; }
+footer { padding: 2.5rem 1rem; text-align: center; }
+a { color: inherit; }
+.status { text-align: center; min-height: 1.5rem; }
 
-body {
-  font-family: Arial, sans-serif;
-  background-color: #f0f0f0;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
+button, .file, input, select { font: inherit; color: inherit; min-height: 2.75rem; border: 2px solid var(--ink); border-radius: .4rem; background: var(--paper); padding: .5rem .9rem; }
+button, .file { cursor: pointer; box-shadow: 0 .25rem 0 var(--ink); transition: transform .08s, box-shadow .08s; }
+button:active, .file:active { transform: translateY(.2rem); box-shadow: 0 .05rem 0 var(--ink); }
+button:disabled { opacity: .55; cursor: not-allowed; }
+button.main { background: var(--pink); color: #fff; }
+:focus-visible, .file:has(:focus-visible) { outline: 3px solid var(--sky); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
