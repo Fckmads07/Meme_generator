@@ -1,40 +1,28 @@
+# Générateur de mèmes
 
-# 🎭 Générateur de Mèmes
+Choisis une image sur une roue 3D, écris ton texte, enregistre ton mème. Fait en React, avec les modèles de l'API Imgflip.
 
----
-
-## Description
-
-Application React qui génère des mèmes avec des images de l'API Imgflip.
-L'utilisateur peut ajouter du texte en haut et en bas de l'image.
-
-Projet scolaire (TP3).
-
----
+- La roue tourne à la souris, au doigt ou avec les boutons, et « Au hasard » la lance.
+- Autant de textes que tu veux (8 au plus), à déplacer sur l'image à la souris, au doigt ou au clavier.
+- Tu peux partir de ta propre photo : elle reste dans ton navigateur.
+- Le mème s'enregistre en PNG, se copie, ou se partage depuis un téléphone.
 
 ## Lancer le projet
 
 ```bash
 npm install
 npm run dev      # serveur de développement
+npm test         # tests
 npm run build    # version de production dans dist/
 npm run lint     # vérification ESLint
 ```
 
-Les images viennent de `https://api.imgflip.com/get_memes` : il faut une connexion Internet.
-Si l'API ne répond pas, un message d'erreur s'affiche au lieu d'une page vide.
+Les images viennent de `https://api.imgflip.com/get_memes` : il faut une connexion Internet. Si l'API ne répond pas, la page le dit et tu peux utiliser ta propre image.
 
----
+## Où est quoi
 
-## Étapes de développement
+- `components/Wheel` : la roue, en CSS 3D
+- `components/Editor` : le texte, l'image et l'enregistrement, sur un `<canvas>`
+- `src/meme.js` : la recherche, la découpe du texte et le dessin, avec leurs tests
 
-- [x] Création des composants Header, Footer, Meme Generator
-- [x] Mettre un Header
-- [x] Mettre un Footer
-- [x] Création du Meme Generator avec useEffect et fetch
-- [x] Mise en page du Meme Generator
-- [x] Mise dans App.jsx pour exécution
-- [x] Modification du CSS
-- [x] Modification du Header
-- [x] Changement de l'icône et du nom du site
-- [x] Amelioration du README
+Commencé comme projet scolaire (TP3), continué ensuite pour le plaisir.
